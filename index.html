@@ -295,12 +295,13 @@ footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:2
   <span class="plane"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg></span>
   <div class="txt"><h2>Un projet en tête ? Parlons-en.</h2><p>Je suis disponible pour échanger sur vos idées et vos projets.</p><span class="mail">mohamed.hadini2017@gmail.com</span></div>
   <a class="btn" href="mailto:mohamed.hadini2017@gmail.com">Me contacter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <a class="btn" href="https://www.linkedin.com/in/mohamed-hadini-3529081bb/" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)"><i class="devicon-linkedin-plain"></i>LinkedIn</a>
 </div></div></div>
 </main>
 
 <footer><div class="wrap">
   <a class="brand" href="#top"><span class="mono"><span>MH</span></span><span><b>Mohamed Hadini</b><small>Développeur Full Stack</small></span></a>
-  <div class="social"><a href="https://github.com/hadiniMohamed"><i class="devicon-github-original"></i>GitHub</a><a href="mailto:mohamed.hadini2017@gmail.com">Email</a><a href="https://www.linkedin.com/"><i class="devicon-linkedin-plain" style="color:#0A66C2"></i>LinkedIn</a></div>
+  <div class="social"><a href="https://github.com/hadiniMohamed"><i class="devicon-github-original"></i>GitHub</a><a href="mailto:mohamed.hadini2017@gmail.com">Email</a><a href="https://www.linkedin.com/in/mohamed-hadini-3529081bb/"><i class="devicon-linkedin-plain" style="color:#0A66C2"></i>LinkedIn</a></div>
   <span class="copy">© 2026 Mohamed Hadini. Tous droits réservés.</span>
 </div></footer>
 
@@ -380,6 +381,7 @@ addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=
 const vis=document.getElementById('visual'),cube=document.getElementById('cube');
 vis.addEventListener('mousemove',e=>{const r=vis.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;cube.style.transform=`rotateY(${x*28}deg) rotateX(${-y*28}deg)`});
 vis.addEventListener('mouseleave',()=>{cube.style.transform=''});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(a&&/^https?:/.test(a.href)&&a.origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer'}},true);
 }
 </script>
 </body>
