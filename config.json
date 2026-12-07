@@ -1,0 +1,67 @@
+{
+  "_aide": "Pour masquer un élément, mettez \"visible\": false (projets) ou false (sections). Les repos GitHub affichés sont ceux qui ont le topic indiqué dans github.topic.",
+  "sections": {
+    "projets": true,
+    "apropos": true,
+    "competences": true,
+    "parcours": true,
+    "contact": true
+  },
+  "projets": [
+    {
+      "titre": "SmartRent AI",
+      "visible": true,
+      "statut": "En développement",
+      "illustration": "maison",
+      "description": "Gestion locative pensée pour le Maroc. L'IA analyse les photos des états des lieux pour détecter les dégâts, avec chat en temps réel, rapports PDF et signature électronique.",
+      "tags": [
+        "Flutter",
+        "NestJS",
+        "FastAPI",
+        "IA"
+      ],
+      "lien": ""
+    },
+    {
+      "titre": "AI Agent Manager",
+      "visible": true,
+      "statut": "En développement",
+      "illustration": "dashboard",
+      "description": "Un poste de pilotage pour agents de code autonomes : chaque agent travaille sur son projet, on suit son activité en direct et on choisit le modèle utilisé.",
+      "tags": [
+        "FastAPI",
+        "Next.js",
+        "Docker"
+      ],
+      "lien": ""
+    },
+    {
+      "titre": "Solution SaaS Taleen",
+      "visible": true,
+      "statut": "Mission · GEB Analysis",
+      "illustration": "ecrans",
+      "description": "Conception, développement et maintenance du backend et du frontend d'une solution SaaS : nouvelles fonctionnalités, optimisation des requêtes et échanges directs avec les équipes métier.",
+      "tags": [
+        "PHP",
+        "MySQL",
+        "JavaScript"
+      ],
+      "lien": ""
+    }
+  ],
+  "github": {
+    "afficher": true,
+    "utilisateur": "hadiniMohamed",
+    "topic": "portfolio",
+    "maximum": 6,
+    "masquer": [],
+    "ordre": [
+      "git-comparator",
+      "chat-rag",
+      "gestion-patients-spring",
+      "ConvertExcelToJson",
+      "pattern_strategy",
+      "jpa-hibernate-spring-data"
+    ]
+  }
+}
